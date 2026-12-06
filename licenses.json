@@ -1,0 +1,98 @@
+{
+ "v": 2,
+ "seq": 1796490900,
+ "enforce": false,
+ "items": {
+  "07fe891b984498a44ce2266978711e46": {
+   "e": "2027-02-27",
+   "r": 0,
+   "t": "faults,guide"
+  },
+  "13d1e3bd382766ebbbad9ea33f347823": {
+   "e": "2027-02-12",
+   "r": 0,
+   "t": "ai,ecu,faults,guide,keygen"
+  },
+  "140643d1e4d011490ccae64f2d82e299": {
+   "e": "2026-12-16",
+   "r": 0,
+   "t": "ai,ecu,faults,guide,keygen"
+  },
+  "1f1b0ee4f4a32035b0b005f0acb02c7d": {
+   "e": "2027-12-02",
+   "r": 0,
+   "t": "faults,guide"
+  },
+  "2e3cdc2c76759baad77ee792c7f4ade3": {
+   "e": "2027-02-14",
+   "r": 0,
+   "t": "FULL"
+  },
+  "32600ceff7586eb4782dcff1d40be9e1": {
+   "e": "2027-05-13",
+   "r": 0,
+   "t": "ai,ecu,faults,guide,keygen"
+  },
+  "34ba12f2626eb09170204b635c4d2847": {
+   "e": "2027-02-27",
+   "r": 0,
+   "t": "FULL"
+  },
+  "5edd7d7165f86d62a466c784a8e56dc4": {
+   "e": "2027-12-05",
+   "r": 0,
+   "t": "faults,guide"
+  },
+  "607b7f4cb6eb62ff5c944eb43f234b54": {
+   "e": "2027-11-17",
+   "r": 0,
+   "t": "FULL"
+  },
+  "72c05a3c2083b5b9ffa42108934fe14d": {
+   "e": "2026-12-05",
+   "r": 1
+  },
+  "8ecfa372b730f0628cdd0175c3e6d7fc": {
+   "e": "2027-11-24",
+   "r": 0,
+   "t": "FULL"
+  },
+  "91de021f7a3117ea4c26648c5561219e": {
+   "e": "2028-12-09",
+   "r": 0,
+   "t": "FULL"
+  },
+  "a957b6cc05bb80124a6f401809e7f812": {
+   "e": "2028-11-17",
+   "r": 0,
+   "t": "FULL"
+  },
+  "b85bd6652a45a699160e5b54fee2d8dc": {
+   "e": "2027-05-30",
+   "r": 0,
+   "t": "FULL"
+  },
+  "bec8291d656e212655df935bd72d5b6e": {
+   "e": "2027-12-03",
+   "r": 0,
+   "t": "FULL"
+  },
+  "e00a7a7b17a5ecfb4dd0e903ad06a074": {
+   "e": "2027-11-15",
+   "r": 0,
+   "t": "faults,guide"
+  },
+  "e0252f9fdc9de82e0b69faca509ea485": {
+   "e": "2027-11-30",
+   "r": 0,
+   "t": "faults,guide"
+  },
+  "f9b8b8f73a22e6b832534b47a66a01c6": {
+   "e": "2026-12-29",
+   "r": 0,
+   "t": "faults,guide"
+  }
+ },
+ "sig": "7XT8_BILTY_KiLOafE2DU1S8BMEFkVCVx8eUC8_oDx9mj2r3CMQfzI25r7XkC0k_ll7H7rv0BkUI73SDdOfiAw",
+ "updated": "2026-12-05T17:15:00.369Z"
+}

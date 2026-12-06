@@ -1,0 +1,8 @@
+{
+  "build": 58,
+  "date": "2026-12-06T17:39:42.310Z",
+  "apk": {
+    "platform": "https://raw.githubusercontent.com/mohamedhassan00720-stack/mechatronic-updates/main/apk/Mechatronic-Platform.apk",
+    "driver": "https://raw.githubusercontent.com/mohamedhassan00720-stack/mechatronic-updates/main/apk/Mechatronic-Driver.apk"
+  }
+}
