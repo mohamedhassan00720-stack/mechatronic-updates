@@ -1,6 +1,6 @@
 {
  "v": 2,
- "seq": 1796490900,
+ "seq": 1797112366,
  "enforce": false,
  "items": {
   "07fe891b984498a44ce2266978711e46": {
@@ -49,8 +49,13 @@
    "t": "FULL"
   },
   "72c05a3c2083b5b9ffa42108934fe14d": {
-   "e": "2026-12-05",
+   "e": "2026-12-12",
    "r": 1
+  },
+  "757a6bb08300caa20862eb88528e06b0": {
+   "e": "2027-12-12",
+   "r": 0,
+   "t": "faults,guide"
   },
   "8ecfa372b730f0628cdd0175c3e6d7fc": {
    "e": "2027-11-24",
@@ -77,6 +82,11 @@
    "r": 0,
    "t": "FULL"
   },
+  "d3adef92b7fde6b99fe4448020cfc353": {
+   "e": "2027-12-06",
+   "r": 0,
+   "t": "FULL"
+  },
   "e00a7a7b17a5ecfb4dd0e903ad06a074": {
    "e": "2027-11-15",
    "r": 0,
@@ -93,6 +103,6 @@
    "t": "faults,guide"
   }
  },
- "sig": "7XT8_BILTY_KiLOafE2DU1S8BMEFkVCVx8eUC8_oDx9mj2r3CMQfzI25r7XkC0k_ll7H7rv0BkUI73SDdOfiAw",
- "updated": "2026-12-05T17:15:00.369Z"
+ "sig": "KHRD5D1jm1Cl4dNTgPsgptAclOTtJ_VLCTCsHc2rw_Fbevwpxm6aasm-hCPR17y-1obt_lUI0J8H2THUHNKXDw",
+ "updated": "2026-12-12T21:52:46.625Z"
 }
