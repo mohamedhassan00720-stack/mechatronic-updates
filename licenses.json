@@ -1,6 +1,6 @@
 {
  "v": 2,
- "seq": 1797442199,
+ "seq": 1797503276,
  "enforce": false,
  "items": {
   "07fe891b984498a44ce2266978711e46": {
@@ -19,7 +19,7 @@
    "t": "ai,ecu,faults,guide,keygen"
   },
   "1dc0f2c7292fde50ef64659619e4414b": {
-   "e": "2027-12-16",
+   "e": "2027-12-17",
    "r": 0,
    "t": "FULL"
   },
@@ -59,7 +59,7 @@
    "t": "FULL"
   },
   "72c05a3c2083b5b9ffa42108934fe14d": {
-   "e": "2026-12-16",
+   "e": "2026-12-17",
    "r": 1
   },
   "757a6bb08300caa20862eb88528e06b0": {
@@ -118,6 +118,6 @@
    "t": "faults,guide"
   }
  },
- "sig": "DMnrLYAUv1ej3ULkOsPsVgcz6h8iHDttsEN5Jmg8krRQnLmCAtpSQyv2gw1ChNedq_7VFICFp1CrhmcQbxi8AQ",
- "updated": "2026-12-16T17:29:59.042Z"
+ "sig": "y-lGIwABYVJQmA5yQlkl7jDGeacHKX_PbD7RNJwOIcHU3GShZfwCaEqt02rx_jZwaLqNVkqbIVK5pMYdEiWWCw",
+ "updated": "2026-12-17T10:27:56.640Z"
 }
