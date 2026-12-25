@@ -1,6 +1,6 @@
 {
  "v": 2,
- "seq": 1797542881,
+ "seq": 1798191739,
  "enforce": false,
  "items": {
   "07fe891b984498a44ce2266978711e46": {
@@ -19,7 +19,7 @@
    "t": "ai,ecu,faults,guide,keygen"
   },
   "1dc0f2c7292fde50ef64659619e4414b": {
-   "e": "2027-12-17",
+   "e": "2028-12-23",
    "r": 0,
    "t": "FULL"
   },
@@ -63,8 +63,13 @@
    "r": 0,
    "t": "FULL"
   },
+  "6e35a13b9156070f76b10ce3503bffdc": {
+   "e": "2027-12-25",
+   "r": 0,
+   "t": "FULL"
+  },
   "72c05a3c2083b5b9ffa42108934fe14d": {
-   "e": "2026-12-17",
+   "e": "2026-12-25",
    "r": 1
   },
   "757a6bb08300caa20862eb88528e06b0": {
@@ -123,6 +128,6 @@
    "t": "faults,guide"
   }
  },
- "sig": "BQVq701DzW0q1x6weBfk1jmD9eaId5byQDsmm9x6Cstz047MqSD88mfxTYEu8MM4x2KjVPE9vn-TaNP3qemcAw",
- "updated": "2026-12-17T21:28:01.383Z"
+ "sig": "Kbp2g481fOWogkFqyO2SFLwUqEu-aIdC_YbTbWqgUy4Fm1J5D7Rovcf5DS0u-pcDUoR0Lr1jnKRJrHBIBhwhAw",
+ "updated": "2026-12-25T09:42:19.391Z"
 }
