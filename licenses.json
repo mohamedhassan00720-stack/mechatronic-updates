@@ -1,6 +1,6 @@
 {
  "v": 2,
- "seq": 1798213850,
+ "seq": 1798213875,
  "enforce": false,
  "items": {
   "07fe891b984498a44ce2266978711e46": {
@@ -88,7 +88,7 @@
    "t": "faults,guide"
   },
   "7894ef68e1ce55ae4379ff99bf574ef4": {
-   "e": "2027-12-25",
+   "e": "2028-12-24",
    "r": 0,
    "t": "FULL"
   },
@@ -143,6 +143,6 @@
    "t": "faults,guide"
   }
  },
- "sig": "nYq9eGpJhY4xqzTDEfof2-LHjcmc_JlNlStFo_fw5BHtGiw-9QKevtKV4cwIGOTNR3N6MEOoGy3gttrDh-BcDw",
- "updated": "2026-12-25T15:50:50.821Z"
+ "sig": "Y7Hj6veUqqJWAOrqMMOGX7N1qgwlVxZQitKIStYVpqXLs4PX9GAqLARqlIeujVOx31DxhbGHLNt7ZwpAvbVCDQ",
+ "updated": "2026-12-25T15:51:15.847Z"
 }
