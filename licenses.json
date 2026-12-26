@@ -1,6 +1,6 @@
 {
  "v": 2,
- "seq": 1798215809,
+ "seq": 1798310348,
  "enforce": false,
  "items": {
   "07fe891b984498a44ce2266978711e46": {
@@ -74,12 +74,17 @@
    "t": "FULL"
   },
   "6e35a13b9156070f76b10ce3503bffdc": {
-   "e": "2027-12-25",
+   "e": "2027-12-26",
+   "r": 0,
+   "t": "FULL"
+  },
+  "70dedff5bfbda53dc75fcb90b3e4ef3a": {
+   "e": "2027-01-25",
    "r": 0,
    "t": "FULL"
   },
   "72c05a3c2083b5b9ffa42108934fe14d": {
-   "e": "2026-12-25",
+   "e": "2026-12-26",
    "r": 1
   },
   "757a6bb08300caa20862eb88528e06b0": {
@@ -143,6 +148,6 @@
    "t": "faults,guide"
   }
  },
- "sig": "ZQlE1knlldcqHU9iCUlvOzbvh9VfwPf7oGz4MKDFtgqXXSGBkRdhcHabTgCe1HyPEFDfF_SqlhCl8G7-Tq7MAg",
- "updated": "2026-12-25T16:23:29.552Z"
+ "sig": "CW46wmSjdAVYHbQJSHCxgFwEcSrSIUWdcw9sqjIpY9JVsvRw_bdPBM-TagN07cUU_GZP6zBzK2vIYDHBLCbYCQ",
+ "updated": "2026-12-26T18:39:08.232Z"
 }
